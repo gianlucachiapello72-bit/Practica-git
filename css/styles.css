@@ -16,6 +16,14 @@ a {
     font-weight: bold;
 }
 
+section {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
 h1 {
     color: crimson;
 }
